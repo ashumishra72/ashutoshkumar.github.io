@@ -1,195 +1,129 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Type" content="text/html; charset=us-ascii">
-  <link href='http://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic' rel='stylesheet' type='text/css'>
-  <link rel="stylesheet" href="style.css">
-  <title>Ashutosh Kumar Mishra</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ashutosh Kumar, electrical and computer engineering graduate student at the University of Miami. Research in computer vision, robotics, and federated learning.">
+<title>Ashutosh Kumar | ECE Research Portfolio</title>
+<style>
+:root{color-scheme:light;--ink:#102a2b;--muted:#465e5e;--teal:#006450;--line:#d4e2dc;--paper:#f7faf6;--white:#fff;--edge:clamp(16px,4vw,56px)}
+*{box-sizing:border-box}
+body{margin:0;font:1rem/1.6 system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+a{color:var(--teal);text-underline-offset:.2em}
+a:focus-visible,summary:focus-visible{outline:3px solid #a84e04;outline-offset:5px}
+img{max-width:100%;height:auto}
+.shell{max-width:1150px;margin:auto;padding:0 var(--edge)}
+.skip{position:absolute;left:1rem;top:.75rem;transform:translateY(-200%);background:white;padding:.5rem;z-index:1}
+.skip:focus{transform:none}
+nav{display:flex;align-items:center;justify-content:space-between;gap:.65rem 1.4rem;flex-wrap:wrap;padding:1rem 0}
+nav div,.links,.tags{display:flex;gap:.65rem 1.1rem;flex-wrap:wrap}
+nav a{font-size:.92rem;font-weight:650}
+.logo{font-weight:800;color:var(--ink);text-decoration:none}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:2rem;padding:clamp(24px,5vw,56px);border-radius:28px;background:#102e2c;color:#f5fff8;overflow:hidden}
+.hero a{color:#c8ffcc}
+.hero h1{font-size:clamp(2.5rem,7.6vw,5.25rem);line-height:1;margin:.3rem 0 1rem;letter-spacing:-.06em}
+.hero p{max-width:56ch}
+.eyebrow{font-size:.78rem;font-weight:750;text-transform:uppercase;letter-spacing:.11em;margin:0;color:var(--teal)}
+.hero .eyebrow{color:#b6edc4}
+.hero figcaption{font-size:.85rem;color:#cfe3d8}
+.hero figure{margin:0;justify-self:center;width:min(100%,256px)}
+.hero figure img{width:100%;aspect-ratio:1;object-fit:cover;object-position:center 36%;display:block;border-radius:24px;border:1px solid #769d88}
+.hero figcaption{margin-top:.55rem}
+.tags span{border:1px solid #638981;border-radius:99px;padding:.15rem .66rem;font-size:.8rem}
+section{margin:3rem 0;scroll-margin-top:1rem}
+h2{font-size:clamp(1.65rem,3vw,2.2rem);line-height:1.15;letter-spacing:-.035em;margin:.35rem 0 1.2rem}
+h3{line-height:1.25}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.card{background:var(--white);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.card-copy{padding:1.15rem 1.25rem}
+.card h3{margin:.3rem 0 .55rem;font-size:1.16rem}
+.card p,.entries p{margin:.35rem 0 .65rem}
+.diagram{display:block;width:100%;height:85px;background:#e9f3ea;color:#2b765c}
+.diagram path,.diagram circle,.diagram rect,.diagram polyline{vector-effect:non-scaling-stroke}
+.entries{margin:0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.entries li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.15rem 1.25rem;padding:.85rem 0;border-bottom:1px solid var(--line)}
+.entries strong{display:block}
+.entries p{grid-column:1/-1}
+.date{font-size:.85rem;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:1.25rem 0 2rem}
+details{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem}
+summary{cursor:pointer;font-weight:700;color:var(--teal)}
+.archive-content img{max-width:35%;height:auto!important;align-self:flex-start}
+.archive-content{overflow-wrap:anywhere}
+@media(max-width:680px){.hero{grid-template-columns:1fr;gap:1.2rem}.hero figure{justify-self:start;width:140px}.grid{grid-template-columns:1fr}.entries li{grid-template-columns:1fr}.archive-content img{max-width:32%}}
+</style>
 </head>
-
 <body>
-  <table width="85%" border="0" align="center" cellspacing="0" cellpadding="0">
-    <tr>
-      <td>
-        <table width="100%" align="center" border="0" cellspacing="0" cellpadding="10">
-          <tr>
-            <td style="display: flex; justify-content: space-between;">
-              <div style="width: 70%;">
-                <p align="center"><name>Ashutosh Mishra</name></p>
-                <p>A dedicated Machine Learning researcher and developer with a strong foundation in AI-driven systems, deeply committed to advancing state-of-the-art methodologies in Machine Learning and Artificial Intelligence. My core interests lie at the intersection of Electrical and Computer Engineering, with a focused engagement in Computer Vision, Federated Learning, and Distributed Learning frameworks. I am driven by a relentless pursuit of knowledge and innovation, aiming to architect scalable, intelligent systems capable of solving real-world, high-complexity problems. My work is fueled by a passion for pushing the boundaries of computational intelligence and contributing to impactful, next-generation AI solutions.</p>
-                <p>Outside the academic realm, I actively document and share my technical exploration through insightful blogs, breaking down sophisticated ideas into digestible knowledge for the broader tech community. I’m inspired by the ambition to craft intelligent, AI-powered systems that address real-world issues and leave a tangible mark on society.</p>
-                
-                <p style="margin-top: 20px;">
-                  <b>Contact Me:</b>
-                  <div style="margin-top: 10px;">
-                    <a href="mailto:ashu13.cuh2024@gmail.com">Email</a> &nbsp;|&nbsp;
-                    <!-- <a href="https://ashutoshmishra72.github.io/pdf/Ashutosh_Resume_RESUME.pdf" target="_blank">CV</a> &nbsp;|&nbsp; -->
-                    <a href="https://github.com/ashumishra72" target="_blank">GitHub</a> &nbsp;|&nbsp;
-                    <a href="https://www.linkedin.com/in/ashutoshkumar1317/" target="_blank">LinkedIn</a> &nbsp;|&nbsp;
-                    <a href="https://ashumishra72.github.io/ashutoshmishra.com/" target="_blank">Old Website</a>
-                  </div>
-                </p>
-              </div>
-            
-              <div style="width: 30%;">
-                <div style="display: flex; justify-content: center;">
-                  <img src="img/fotor-2025072993628.jpg" style="width: 80%; height: auto;">
-                </div>
-              </div>
-            </td>
-          </tr>
-          <tr>
-            <td width="85%" valign="middle">
-<h3 align="left">Experience</h3>
-<p>
-  <ul>
-    <li>I have previously interned at Bihar State Power Transmission Company Limited (BSPTCL), Patna (Power Systems), Tata Steel, Jamshedpur (Industrial Automation), and NIELIT Bihta (Embedded Systems).</li>
-    <li>
-      <p>
-  I am associated with several research groups, as listed below:
-  <table width="100%" border="0" cellspacing="0" cellpadding="5">
-    <tr>
-      <th align="left">Lab/Research Group</th>
-      <th align="left">Faculty Mentor</th>
-      <th align="left">Research Area</th>
-      <th align="left">Tenure</th>
-    </tr>
-    <tr>
-      <td>AI Lab, IIT Patna (CSE Dept)</td>
-      <td>Prof. Rajiv Misra</td>
-      <td>Federated Sensing & Distributed Learning</td>
-      <td>Dec 2024 - Apr 2025</td>
-    </tr>
-    <tr>
-      <td>AI Lab, IIT Roorkee (EE Dept)</td>
-      <td>Dr. P. Sumathi</td>
-      <td>Real-time Object Tracking using FPGA & Jetson Nano</td>
-      <td>Apr 2024 - Jul 2024</td>
-    </tr>
-    <tr>
-      <td>Machine Vision Lab, IIT Roorkee (CSE Dept)</td>
-      <td>Prof. Partha Pratim Roy</td>
-      <td>AI Chatbot using Python</td>
-      <td>Feb 2024 - Mar 2024</td>
-    </tr>
-  </table>
-</p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="shell">
+<nav aria-label="Main navigation"><a class="logo" href="#main">Ashutosh Kumar</a><div><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#tools">Tools</a><a href="#contact">Contact</a></div></nav>
+</header>
+<main class="shell" id="main">
+<header class="hero">
+<div>
+<p class="eyebrow">Electrical &amp; Computer Engineering · University of Miami</p>
+<h1>Ashutosh Kumar</h1>
+<p>I’m an ECE graduate student working on how machines perceive motion and how learning systems adapt when their inputs change. My projects span computer vision, robotics, wireless sensing, and federated learning.</p>
+<div class="tags" aria-label="Research interests"><span>Computer vision</span><span>Robot perception</span><span>Federated learning</span><span>Embedded AI</span></div>
+<p class="links"><a href="#projects">Explore my projects</a><a href="https://github.com/ashumishra72">GitHub</a><a href="https://www.linkedin.com/in/ashutoshkumar1317/">LinkedIn</a></p>
+</div>
+<figure><img src="img/fotor-2025072993628.jpg" alt="Portrait of Ashutosh Kumar"><figcaption>Graduate student · Coral Gables, Florida</figcaption></figure>
+</header>
 
-<br>
+<section id="projects">
+<p class="eyebrow">Research and implementation</p>
+<h2>Selected projects</h2>
+<div class="grid">
+<article class="card">
+<svg class="diagram" viewBox="0 0 330 85" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M55 65H275M55 15V65M63 54l32-17 20 12 29-31 28 23 29-13 34 20 32-25"/><path opacity=".35" d="M61 32l35 15 30-21 28 20 28-28 37 21 39-11"/><circle cx="144" cy="18" r="4" fill="currentColor"/></svg>
+<div class="card-copy"><p class="eyebrow">Wireless sensing · Neural networks</p><h3>Vehicle positioning from wireless signals</h3><p>Used channel state information to estimate vehicle position and classify line-of-sight conditions. Compared PyTorch neural networks and scikit-learn baselines, then evaluated on held-out locations to test generalization.</p><a href="https://github.com/ashumishra72/Vehicle-Positioning-and-LoS-NLoS-Classification-Using-CSI-and-Neural-Networks">View positioning code</a></div>
+</article>
+<article class="card">
+<svg class="diagram" viewBox="0 0 330 85" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="51" y="14" width="65" height="57" rx="8"/><rect x="132" y="14" width="65" height="57" rx="8"/><rect x="213" y="14" width="65" height="57" rx="8"/><path d="M75 53l8-15 15 11m-15-11 7-8m63 23 15-17 12 6m-12-6 3-9m59 26 12-13 14-9m-14 9 17 14"/><circle cx="90" cy="27" r="3"/><circle cx="171" cy="24" r="3"/><circle cx="258" cy="28" r="3"/></svg>
+<div class="card-copy"><p class="eyebrow">Generative AI · Video understanding</p><h3>SynthMotion</h3><p>Worked on pose extraction and motion checks for pose-guided video generation. The team explored using synthetic clips alongside real videos to train action-recognition models.</p></div>
+</article>
+<article class="card">
+<svg class="diagram" viewBox="0 0 330 85" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M70 64Q104 55 140 36 M192 29Q226 31 262 13"/><path stroke-dasharray="4 5" d="M140 36Q166 23 192 29"/><circle cx="70" cy="64" r="4"/><circle cx="140" cy="36" r="4"/><circle cx="192" cy="29" r="4"/><circle cx="262" cy="13" r="4"/></svg>
+<div class="card-copy"><p class="eyebrow">Vision · State estimation</p><h3>Surgical instrument tracking under occlusion</h3><p>Combined YOLO11 segmentation with Kalman tracking to bridge missed tool-tip detections. On one annotated training video it improved frame-level detection during occlusion, but did not improve whole-event detection.</p><a href="https://github.com/ashumishra72/Occlusion-Aware-Instrument-Tip-Collision-Detection-Kalman">View tracking code</a></div>
+</article>
+<article class="card">
+<svg class="diagram" viewBox="0 0 330 85" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path opacity=".45" d="M105 12h120v60H105zM125 12v60m20-60v60m20-60v60m20-60v60m20-60v60m-100-40h120m-120 20h120"/><path stroke-width="3" d="M115 62h40V42h40V22h20"/><circle cx="115" cy="62" r="4" fill="currentColor"/><circle cx="215" cy="22" r="4" fill="currentColor"/></svg>
+<div class="card-copy"><p class="eyebrow">Robotics · Reinforcement learning</p><h3>Maze navigation with Q-learning and DQN</h3><p>Implemented and compared tabular Q-learning and a deep Q-network for maze navigation, and ran multi-seed hyperparameter experiments in a PyGame simulator.</p><a href="https://github.com/ashumishra72/Q-Learning-and-Deep-Q-Network-for-Maze-Pathfinding-Design-Hyperparameter-Analysis-and-Extensions">View navigation code</a></div>
+</article>
+</div><p><a href="https://github.com/ashumishra72?tab=repositories">Browse all public GitHub repositories</a></p>
+</section>
 
-<p>
-  <b>Professional Experience:</b>
-  <ul>
-    <li>
-      <b>Project Assistant II</b><br>
-      National Institute of Technology, Patna · Full-time<br>
-      <i>Aug 2025 – Present · 3 months · Patna, Bihar, India · On-site</i><br>
-      Working as a Project Assistant in a DBT-funded project at the Department of Electrical Engineering, NIT Patna, focused on developing novel soft-robotic joints using piezoelectric composite elastomer-based synthetic muscle fibres for assistive applications, contributing to research, design, and testing of advanced soft-robotic systems.<br>
-      <b>Skills:</b> 3D Modeling, AutoCAD, Robotics
-    </li>
-    <br>
-    <li>
-      <b>Project Assistant</b><br>
-      Indian Institute of Technology, Patna · Full-time<br>
-      <i>Jan 2025 – Apr 2025 · 4 months · Patna, Bihar, India · On-site</i><br>
-      Developed a federated sensing framework integrating elastic updates and adaptive synchronization, improving model accuracy by 18.8% and reducing cloud idle time by 74.5% on real-world datasets.<br>
-      <b>Skills:</b> Federated Learning, Machine Learning Algorithms
-    </li>
-    <br>
-    <li>
-      <b>Research Internship</b><br>
-      Indian Institute of Technology, Roorkee · Internship<br>
-      <i>Feb 2024 – Jul 2024 · 6 months · Roorkee, Uttarakhand, India · On-site</i><br>
-      Implemented a real-time object tracking system using FPGA and Jetson Nano.<br>
-      <b>Skills:</b> Oral Communication, Problem Solving, Embedded Systems
-    </li>
-    <br>
-    <li>
-      <b>Project Intern</b><br>
-      Tata Steel · Internship<br>
-      <i>Jun 2023 – Sep 2023 · 4 months · Jamshedpur, Jharkhand, India · On-site</i><br>
-      Worked on the project "Study of Basic Level Automation and Data Communication in Hot Strip Mill".<br>
-      <b>Skills:</b> Industrial Automation, Data Communication
-    </li>
-  </ul>
-</p>
-
-
-<h3 align="left">Education</h3>
-<table width="100%" border="0" cellspacing="0" cellpadding="10">
-  <tr>
-    <th align="left">Degree</th>
-    <th align="left">School/University</th>
-    <th align="left">Percentage/CGPA</th>
-    <th align="left">Duration</th>
-  </tr>
-  <tr>
-    <td>Bachelor of Technology in Electrical Engineering</td>
-    <td>Central University of Haryana, Mahendragarh</td>
-    <td>8.36 / 10 (Top 1 Percentile)</td>
-    <td>Aug 2020 - Jul 2024</td>
-  </tr>
-  <tr>
-    <td>Senior Secondary</td>
-    <td>Shivam International School</td>
-    <td>82 / 100</td>
-    <td>2020</td>
-  </tr>
-</table>
-<h3 align="left">Skills</h3>
-<table width="100%" cellspacing="0" cellpadding="5">
-  <tr>
-    <td><b>Programming Languages</b></td>
-    <td>Python, JavaScript, HTML, CSS, MATLAB, LaTeX</td>
-  </tr>
-  <tr>
-    <td><b>Machine Learning & Deep Learning</b></td>
-    <td>
-      TensorFlow, PyTorch, Keras, OpenCV, NLTK, Scikit-learn<br>
-      CNNs, RNNs, LSTM, GRU, BiLSTM, Transformer Models<br>
-      Object Detection: YOLO, SSD, Faster R-CNN<br>
-      Real-time ML with IoT Sensors
-    </td>
-  </tr>
-  <tr>
-    <td><b>Tools & Platforms</b></td>
-    <td>Linux (Ubuntu), Jupyter Notebook, Git/GitHub, Google Colab</td>
-  </tr>
-  <tr>
-    <td><b>Development Frameworks</b></td>
-    <td>Javascript, CSS</td>
-  </tr>
-  <tr>
-    <td><b>Soft Skills</b></td>
-    <td>Project Management, Team Leadership, Technical Communication, Presentation Skills, Multidisciplinary Collaboration</td>
-  </tr>
-</table>
-            </td>
-          </tr>
-          <tr>
-            <td>
-<h3 align="left">Publications & Contributions</h3>
-<ul>
-  <li>
-    <b>Dataset Publication:</b><br>
-    <strong>DIRS24.v1 – Dataset for Intelligent Road Scenarios</strong><br>
-    <em>Authors:</em> Saurav Kumar (IIT Roorkee), Ashutosh Kumar (CUH), Sumathi Parasuraman (IIT Roorkee)<br>
-    <em>Platform:</em> <a href="https://ieee-dataport.org/documents/dirs24v1-dataset" target="_blank">IEEE DataPort</a> | <a href="https://doi.org/10.21227/q3hd-v088" target="_blank">DOI: 10.21227/q3hd-v088</a><br>
-    <em>Abstract:</em> DIRS24.v1 is a curated dataset captured in diverse campus environments for developing perception modules in ADAS. It contains 2374 images annotated across multiple formats including COCO, Pascal VOC, YOLOv7-v9. The dataset supports object detection tasks such as pedestrian, car, cyclist, and more.<br>
-  </li>
-  <br>
-  <li>
-    <b>Journal (Under Review):</b><br>
-    <strong>Federated Sensing: Edge-Cloud Elastic Collaborative Learning for Intelligent Sensing</strong><br>
-    <em>Authors:</em> Ashutosh Kumar, Dr. Rajiv Misra (IIT Patna), Dr. Sudhir Kumar (IIT Patna)<br>
-    <em>Status:</em> Under review (2025)<br>
-    This research presents a novel federated learning framework combining elastic local updates and adaptive synchronization, achieving significant improvements in model accuracy and cloud efficiency on real-world environmental datasets.
-  </li>
+<section id="experience">
+<p class="eyebrow">Labs and industry</p><h2>Experience</h2>
+<ul class="entries">
+<li><strong>NIT Patna · Project Associate</strong><span class="date">Jul–Nov 2025</span><p>Contributed to a DBT-funded project on a soft robotic joint for assistive applications.</p></li>
+<li><strong>IIT Patna, AI Lab · Project Assistant</strong><span class="date">Dec 2024–Apr 2025</span><p>Developed a federated sensing framework for collaborative learning between edge devices and the cloud.</p></li>
+<li><strong>IIT Roorkee · Research Intern</strong><span class="date">Apr–Jul 2024</span><p>Built a real-time object detection and tracking system using FPGAs and NVIDIA Jetson Nano, with YOLO and vision transformer models.</p></li>
+<li><strong>IIT Roorkee, Machine Vision Lab · Research Intern</strong><span class="date">Feb–Mar 2024</span><p>Worked on computer vision research.</p></li>
+<li><strong>Tata Steel · Intern</strong><span class="date">Jun–Aug 2023</span><p>Studied automation and data communications in the Hot Strip Mill.</p></li>
+<li><strong>Bihar State Power Transmission Company Limited · Intern</strong><span class="date">May–Jul 2022</span><p>Studied substation operations and protection systems.</p></li>
 </ul>
-<h3>Projects</h3>
+</section>
+
+<section id="education">
+<p class="eyebrow">Academic background</p><h2>Education</h2>
+<ul class="entries">
+<li><strong>University of Miami · Graduate studies in Electrical and Computer Engineering</strong><span class="date">2026–present</span><p>Coursework: Machine Learning, Neural Networks, Computer Vision, Robotics, and Generative AI.</p></li>
+<li><strong>Central University of Haryana · B.Tech. in Electrical Engineering</strong><span class="date">2020–2024</span><p>Coursework: Electrical Machines, Control Systems, Power Electronics, Electrical Circuits, and Microprocessors.</p></li>
+</ul>
+</section>
+<section id="tools">
+<p class="eyebrow">Technical toolkit</p><h2>Tools I use</h2>
+<ul class="entries">
+<li><strong>Programming and experiments</strong><p>Python, MATLAB, NumPy, pandas, Jupyter, Matplotlib, and Git/GitHub.</p></li>
+<li><strong>Machine learning and computer vision</strong><p>PyTorch, scikit-learn, OpenCV, YOLO, DeepSORT, vision transformers, optical flow, and pose-guided video generation.</p></li>
+<li><strong>Robotics and embedded systems</strong><p>PyGame simulation, Q-learning and DQN, Kalman filtering, FPGA, NVIDIA Jetson Nano, Arduino, and AutoCAD.</p></li>
+<li><strong>Electrical engineering interests</strong><p>Power electronics, renewable energy, and applying machine learning to energy systems.</p></li>
+</ul>
+</section>
+<section id="data"><p class="eyebrow">Open data</p><h2>DIRS24.v1 campus traffic dataset</h2><p>Developed a campus traffic dataset for object detection and traffic perception as part of my undergraduate work on real-time movement tracking.</p><p><a href="https://doi.org/10.21227/q3hd-v088">View dataset and DOI</a></p></section>
+<section aria-label="Archive"><details><summary>Earlier projects, workshops, courses, and awards</summary><div class="archive-content">
+
 <div style="height: 400px; overflow-y: auto; border: 1px solid #eee; padding: 15px;">
 
   <!-- Project Item 1 -->
@@ -331,9 +265,15 @@
 <ul>
   <li>Stood 14/300 in Coding Club, Central University of Haryana</li>
   <li>3rd Position in Debate Competition, St. Mary’s School</li>
-  <li>Marathon Winner, 2019</li>
-  <li>Intel GenAI Hackathon Winner, March 2024</li>
+  <li>Marathon Winner, March 2024</li>
+  <li>3rd Prize, Intel GenAI Hackathon, IIT Roorkee</li>
   <li>3rd Rank in India at IIT Roorkee NSS Quiz</li>
   <li>1st Rank in NSS Quiz</li>
 </ul>
 
+
+</div></details></section>
+</main>
+<footer id="contact"><div class="shell"><strong>Contact</strong><p class="links"><a href="mailto:ashu13.cuh2024@gmail.com">Email</a><a href="https://github.com/ashumishra72">GitHub</a><a href="https://www.linkedin.com/in/ashutoshkumar1317/">LinkedIn</a><a href="https://ashumishra72.github.io/ashutoshmishra.com/">Earlier website</a></p></div></footer>
+</body>
+</html>
